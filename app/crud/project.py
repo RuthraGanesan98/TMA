@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Session
+from app.schemas import ProjectCreate, ProjectResponse, ProjectUpdate
+from app.models import Project
 
-from schemas import ProjectCreate, ProjectResponse, ProjectUpdate
-from models import Project
 
 def create_project(db: Session, project:ProjectCreate) -> ProjectResponse:
     existing_project = (

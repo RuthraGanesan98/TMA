@@ -1,9 +1,9 @@
 from fastapi import APIRouter, Depends, HTTPException, status, Query
 from sqlalchemy.orm import Session
 
-from database import get_db
-from schemas import TaskCreate, TaskResponse, TaskStatus, TaskType, TaskUpdate
-from crud.tasks import create_task, update_task, get_all_tasks, delete_task
+from app.database import get_db
+from app.schemas import TaskCreate, TaskResponse, TaskStatus, TaskType, TaskUpdate
+from app.crud.tasks import create_task, update_task, get_all_tasks, delete_task
 
 
 router = APIRouter(

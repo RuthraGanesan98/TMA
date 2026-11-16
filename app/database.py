@@ -2,7 +2,7 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, DeclarativeBase
 
 
-DATABASE_URL = "mysql+pymysql://root:password@localhost:3306/twa"
+DATABASE_URL = "mysql+pymysql://root:password@localhost:3306/task_manager"
 
 
 engine = create_engine(

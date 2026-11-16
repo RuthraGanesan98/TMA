@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Session
 
-from models import Task, Project, User
-from schemas import TaskCreate, TaskUpdate, TaskStatus, TaskType
+from app.models import Task, Project, User
+from app.schemas import TaskCreate, TaskUpdate, TaskStatus, TaskType
 
 
 def create_task(db: Session, task_data: TaskCreate, created_by: int):
